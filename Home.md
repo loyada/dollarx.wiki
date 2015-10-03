@@ -1,6 +1,6 @@
 #Examples
 ***
-** Note: In the code example I refer to the Scala version. The Java version is less "fancy", but similar.**
+**Note: In the code example I refer to the Scala version. The Java version is less "fancy", but similar.**
 ***
 ### Declaring DOM elements
 **Unlike other libraries, declaring DOM elements has nothing to do with the browser. The browser will be accessed only when we need to perform an action or an assertion.**
