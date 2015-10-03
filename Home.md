@@ -1,7 +1,9 @@
 ##Examples
-
-Declare DOM element as you typically describe them in English. Debug them easily since their description is English-like.
+### Declaring DOM elements
+**Unlike other libraries, declaring DOM elements has nothing to do with the browser! **
+Declare DOM element as you typically describe them in English. Debug them easily since their description is English-like. 
 The DSL allows to build arbitrarily complex definitions easily.
+
 ```java
   val dialog = div withClass "ui-dialog" withText "foo"
   println(dialog)
