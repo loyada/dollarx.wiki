@@ -1,7 +1,7 @@
 #Examples
 ### Declaring DOM elements
-**Unlike other libraries, declaring DOM elements has nothing to do with the browser! **
-
+***
+**Unlike other libraries, declaring DOM elements has nothing to do with the browser. The browser will be accessed only when we need to perform an action or an assertion.**
 ***
 
 Declare DOM element as you typically describe them in English. Debug them easily since their description is English-like. 
