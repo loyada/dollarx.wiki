@@ -114,6 +114,6 @@ But the difference is much more than skin deep. In the typical success scenario,
 
 More examples can be found under jdollarx-example, dollarx-example directories.      
 
-### Behavior test examples instructions
+### Behavior Tests Examples Instructions
 For the behavior tests examples (in dollarx-example, jdollarx-example) to work, you need to
 download the chrome selenium driver and set an environment variable 'CHROMEDRIVERPATH' to its path location.
