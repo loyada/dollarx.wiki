@@ -78,3 +78,22 @@ scroll to el / scroll right 100
 
 ```
 The emphasis is on ease and readability. Simple!
+
+### Performing Assertions
+The library includes custom matchers for ScalaTest and Hamcrest. These matchers are optimized for performance, readability, and clear error messages.
+The following snippets are taken from:
+[dollarx-example/src/test/java/info/dollarx/ExampleTest.scala](https://github.com/loyada/dollarx/blob/master/dollarx-example/src/test/java/info/dollarx/ExampleTest.scala).
+Note how simple it is to understand the tests.
+```java
+      val results = div that (has id "search")
+      val resultsLink = anchor inside results
+      val amazonAsFirstResult = first occurrenceOf resultsLink and (has textContaining "amazon.com")
+      amazonAsFirstResult must be(present)
+```
+What would happen if an assertion fails? Let's say we assert:
+```java
+      val results = div that (has id "search")
+      val resultsLink = anchor inside results describedBy "search result"
+      val amazonResult = resultsLink that (has textContaining "amazon.com")
+      amazonResult must appear(1000 timesOrMore)
+```
