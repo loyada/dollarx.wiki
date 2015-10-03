@@ -110,3 +110,7 @@ Much more readable than "Expected 1000, found 5"...
 But the difference is much more than skin deep. In the typical success scenario, the assertion above will query atomically for an html element that contains "amazonResult" a thousand or more times. This is not only a lot faster (one element compared to 1000), it is also more correct, since it solves issues related to race conditions, especially prominent when working with frameworks with dynamic templating, such as AngularJS. 
 
 More examples can be found under jdollarx-example, dollarx-example directories.      
+
+### Behavior test examples instructions
+For the behavior tests examples (in dollarx-example, jdollarx-example) to work, you need to
+download the chrome selenium driver and set an environment variable 'CHROMEDRIVERPATH' to its path location.
