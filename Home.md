@@ -63,4 +63,17 @@ EASY!
 ```
 See the "test" folder for many examples of the expressiveness of the API to declar a "Path" object.
 ### Performing actions
+The emphasis is on ease and readability. Simple!
+```java
+click on myButton / click at myButton
+hover over myButton
+doubleClick on myButton
+sendKeys("a", "b", "c", "def") to el
+sendKeys("abc") toBrowser()
+pressKeyDown(Keys.ALT) inBrowser()
+releaseKey(Keys.ALT) whileFocusedOn el
+dragAndDrop(el) to anotherElement
+dragAndDrop(el) to offset (10, 10)
+scroll to el / scroll right 100
 
+```
