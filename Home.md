@@ -2,7 +2,7 @@
 ***
 _**Note: In the code example I refer to the Scala version. The Java version is less "fancy", but similar.**_
 ***
-### Declaring DOM elements
+### Declaring DOM Elements
 **Unlike other libraries, declaring DOM elements has nothing to do with the browser. The browser will be accessed only when we need to perform an action or an assertion.**
 
 
@@ -62,7 +62,8 @@ EASY!
   val row = element that(has cssClass "abcd") and (has ancestor dialog)
 ```
 See the "test" folder for many examples of the expressiveness of the API to declar a "Path" object.
-### Performing actions
+
+### Performing Actions
 Alright. You defined the elements you want to interact with. The next time is probably to perform some actions.  Some examples :
 ```java
 click on myButton / click at myButton
