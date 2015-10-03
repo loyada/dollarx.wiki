@@ -63,7 +63,7 @@ EASY!
 ```
 See the "test" folder for many examples of the expressiveness of the API to declar a "Path" object.
 ### Performing actions
-The emphasis is on ease and readability. Simple!
+Alright. You defined the elements you want to interact with. The next time is probably to perform some actions.  Some examples:
 ```java
 click on myButton / click at myButton
 hover over myButton
@@ -77,3 +77,4 @@ dragAndDrop(el) to offset (10, 10)
 scroll to el / scroll right 100
 
 ```
+The emphasis is on ease and readability. Simple!
