@@ -1,8 +1,10 @@
 #Examples
+***
+** Note: In the code example I refer to the Scala version. The Java version is less "fancy", but similar.**
+***
 ### Declaring DOM elements
-***
 **Unlike other libraries, declaring DOM elements has nothing to do with the browser. The browser will be accessed only when we need to perform an action or an assertion.**
-***
+
 
 Declare DOM element as you typically describe them in English. Debug them easily since their description is English-like. 
 The DSL allows to build arbitrarily complex definitions easily.
@@ -59,3 +61,6 @@ EASY!
 
   val row = element that(has cssClass "abcd") and (has ancestor dialog)
 ```
+See the "test" folder for many examples of the expressiveness of the API to declar a "Path" object.
+### Performing actions
+
