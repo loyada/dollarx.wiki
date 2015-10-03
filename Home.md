@@ -63,7 +63,7 @@ EASY!
 ```
 See the "test" folder for many examples of the expressiveness of the API to declar a "Path" object.
 ### Performing actions
-Alright. You defined the elements you want to interact with. The next time is probably to perform some actions.  Some examples:
+Alright. You defined the elements you want to interact with. The next time is probably to perform some actions.  Some examples :
 ```java
 click on myButton / click at myButton
 hover over myButton
@@ -78,11 +78,12 @@ scroll to el / scroll right 100
 
 ```
 The emphasis is on ease and readability. Simple!
+<Br>The examples above use the single-browser flavor of the library, for simplicity. The "standard" flavor is multiple-browser.
 
 ### Performing Assertions
 The library includes custom matchers for ScalaTest and Hamcrest. These matchers are optimized for performance, readability, and clear error messages.
-The following snippets are taken from:
-[dollarx-example/src/test/java/info/dollarx/ExampleTest.scala](https://github.com/loyada/dollarx/blob/master/dollarx-example/src/test/java/info/dollarx/ExampleTest.scala).
+<Br>The following snippets are taken from:
+[dollarx-example/src/test/java/info/dollarx/ExampleTest.scala](https://github.com/loyada/dollarx/blob/master/dollarx-example/src/test/java/info/dollarx/ExampleTest.scala), and demonstrate the single-browser flavor of the library, for simplicity. 
 Note how simple it is to understand the tests.
 ```java
       val results = div that (has id "search")
@@ -107,6 +108,7 @@ containing "amazon.com" should appear at least 1000 times, but it appears
      ...
 ```
 Much more readable than "Expected 1000, found 5"...
+<Br>
 But the difference is much more than skin deep. In the typical success scenario, the assertion above will query atomically for an html element that contains "amazonResult" a thousand or more times. This is not only a lot faster (one element compared to 1000), it is also more correct, since it solves issues related to race conditions, especially prominent when working with frameworks with dynamic templating, such as AngularJS. 
 
 More examples can be found under jdollarx-example, dollarx-example directories.      
