@@ -99,7 +99,8 @@ What would happen if an assertion fails? Let's say we assert:
 ```
 Running the test will result in:
 ```
-org.scalatest.exceptions.TestFailedException: search result, that has text containing "amazon.com" should appear at least 1000 times, but it appears 5 times
+org.scalatest.exceptions.TestFailedException: search result, that has text 
+containing "amazon.com" should appear at least 1000 times, but it appears 5 times
      at org.scalatest.MatchersHelper$....
      at .....
      ...
