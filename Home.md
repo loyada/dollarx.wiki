@@ -3,7 +3,7 @@
 _**Note: In the code example I refer to the Scala version. The Java version is less "fancy", but similar.**_
 ***
 ### Declaring DOM Elements
-**Unlike other libraries, declaring DOM elements has nothing to do with the browser. The browser will be accessed only when we need to perform an action or an assertion.**
+**Unlike other libraries, declaring DOM elements has nothing to do with the browser. The browser will be accessed only when we need to perform an action or an assertion. This allows to easily define arbitrarily complex elements based on other elements, without worrying about impact to performance, stale elements or other timing issues.**
 
 
 Declare DOM element as you typically describe them in English. Debug them easily since their description is English-like. 
